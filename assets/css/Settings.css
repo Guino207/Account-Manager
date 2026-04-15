@@ -129,6 +129,7 @@ h3{
 }
 .botão-fechar:hover{
   background-color: red;
+  color: white;
 }
 
 /* A parte do body */
