@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lançamentos</title>
+</head>
+<body>
+    <div class="container">
+        <aside>
+          <h2>ACCOUNT MANAGER</h2>
+          <ul>
+            <li><span><a href="dasboard.html">Dashboard</a></span></li><br>
+            <li><span><a href="plano.html">Plano de Contas</a></span></li><br>
+            <li class="active"><span><a href="#">Lançamentos</a></span></li><br>
+            <li><span><a href="relatório.html">Relatórios</a></span></li><br>
+            <li><span><a href="settings.html">Configurações</a></span></li><br>
+            <li onclick="loghout()"><span>Terminar sessão</span></li>
+          </ul>
+        </aside>
+
+        <main class="main">
+            <div class="header">
+              <h1>Lançamentos Financeiros</h1>
+             <div class="user"><button onclick="openForm()" class="criarConta">+ Novo Lançamento</button></div>
+            </div><br><br>
+        <table>
+            <thead>
+                <tr>
+                    <th>Data</th>
+                    <th>Descrição</th>
+                    <th>Tipo</th>
+                    <th>Valor</th>
+                </tr>
+            </thead>
+
+        <tbody>
+            <tr>
+                <td>25/08/2025</td>
+                <td>Venda de produto Y</td>
+                <td>Receita</td>
+                <td class="Valor receita">R$ 5000,00</td>
+            </tr>
+            <tr>
+                <td>20/08/2025</td>
+                <td>Pagamento de fornecedor B</td>
+                <td>Despesa</td>
+                <td class="Valor despesa">R$ 2500,00</td>
+            </tr>
+            <tr>
+                <td>18/08/2025</td>
+                <td>Prestação de serviço C</td>
+                <td>Receita</td>
+                <td class="valor receita">R$ 3000,00</td>
+            </tr>
+            <tr>
+                <td>10/08/2025</td>
+                <td>Reembolso de despesa D</td>
+                <td>Despesa</td>
+                <td class="valor despesa">R$ 10000,00</td>
+            </tr>
+            <tr>
+                <td>05/08/2025</td>
+                <td>Venda de produto X</td>
+                <td>Receita</td>
+                <td class="valor receita">R$ 600,00</td>
+            </tr>
+        </tbody>
+        </table>
+    </main>
+
+
+    <div class="SpaceNeutro" id="form">
+      <div class="form">
+        <span class="fechar" onclick="closeForm()">X</span>
+        <h2>Novo lançamento</h2>
+        <form action="" method="post" id="form-lancamento">
+          <label for="">Data:</label>
+          <input type="date">
+
+          <label for="">Descrição:</label>
+          <input type="text" placeholder="Ex.: produto Z">
+
+          <label for="">Tipo:</label>
+          <select name="" id="">
+            <option value="">Selecione</option>
+            <option value="">Receita</option>
+            <option value="">Despesa</option>
+          </select>
+
+          <label for="">Valor:</label>
+          <input type="number" name="" id="" placeholder="Ex.: 5000">
+
+          <button type="submit" onclick="closeForm()">Salvar</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="Terminar" id="mensagem">
+      <div class="conteudo">
+        <div class="">
+          <form action="" method="post" id="mensagem">
+            <h3>Tens a certeza de queres Terminar sessão?</h3><br><br><br><br>
+            <div class="buttons">
+              <button class="botão-save" onclick="closeForm()">Sim</button>
+              <button class="botão-fechar" onclick="closeForm()">Não</button>
+              </div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+<script src="Js.js"></script>
+</body>
+</html>
