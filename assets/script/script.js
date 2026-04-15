@@ -18,5 +18,5 @@ btnCadastro.onclick = () => {
 
     btnCadastro.classList.add("active");
     btnLogin.classList.remove("active");
-    frame.src = "cadastro.html";
+    frame.src = "Cadastro.html";
 }
