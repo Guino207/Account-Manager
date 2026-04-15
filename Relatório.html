@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relatórios</title>
+    <link rel="stylesheet" href="./assets/css/Relatorio.css">
+</head>
+<body>
+    <div class="container">
+        <aside>
+          <h2>ACCOUNT MANAGER</h2>
+          <ul>
+            <li><span><a href="Dashboard.html">Dashboard</a></span></li><br>
+            <li><span><a href="Plano.html">Plano de Contas</a></span></li><br>
+            <li><span><a href="Lançamento.html">Lançamentos</a></span></li><br>
+            <li class="active"><span><a href="#">Relatórios</a></span></li><br>
+            <li><span><a href="Settings.html">Configurações</a></span></li><br>
+            <li onclick="loghout()"><span>Terminar sessão</span></li>
+          </ul>
+        </aside>
+
+        <main class="main">
+            <div class="header">
+                <h1>Relatórios</h1> 
+                <div class="user">
+                    <span>Usuário</span>
+                  </div>
+            </div><br><br>
+
+            <div class="filtros-relatorio">
+                <label for="">Data inicial:</label>
+                <input type="date" name="" id="">
+            <label for="">Data final:</label>
+                <input type="date" name="" id="">
+            <label for="">Tipo:</label>
+                <select name="" id="">
+                    <option value="">Todos</option>
+                    <option value="">Receitas</option>
+                    <option value="">Despesas</option>
+                </select><br><br><br><br>
+                <button type="submit" name="gerar">Gerar resumo</button>
+            </div><br>
+
+            <table class="tabela">
+                <thead>
+                    <tr>
+                        <th>Data</th>
+                        <th>Descrição</th>
+                        <th>Tipo</th>
+                        <th>Valor</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>20/07/2025</td>
+                        <td>Venda de produto X</td>
+                        <td>Receita</td>
+                        <td class="positivo">R$ 3000,00</td>
+                    </tr>
+                    <tr>
+                        <td>22/07/2025</td>
+                        <td>Pagamento do fornecedor A</td>
+                        <td>Despesas</td>
+                        <td class="negativo">R$ 1200,00</td>
+                    </tr>
+                </tbody>
+            </table>
+        </main>
+        </div>
+
+        <div class="Terminar" id="mensagem">
+          <div class="conteudo">
+            <div class="">
+              <form action="" method="post" id="mensagem">
+                <h3>Tens a certeza de queres Terminar sessão?</h3><br><br><br><br>
+                <div class="buttons">
+                  <button class="botão-save" onclick="closeForm()">Sim</button>
+                  <button class="botão-fechar" onclick="closeForm()">Não</button>
+                  </div>
+              </form>
+            </div>
+          </div>
+        </div>
+     
+        <script src="Js.js"></script>
+</body>
+</html>

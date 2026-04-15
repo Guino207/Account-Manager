@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./assets/css/Settings.css">
+</head>
+<body>
+    <div class="container">
+        <aside>
+          <h2>ACCOUNT MANAGER</h2>
+          <ul>
+            <li><span><a href="Dashboard.html">Dashboard</a></span></li><br>
+            <li><span><a href="Plano.html">Plano de Contas</a></span></li><br>
+            <li><span><a href="Plano.html">Lançamentos</a></span></li><br>
+            <li><span><a href="Relatório.html">Relatórios</a></span></li><br>
+            <li class="active"><span><a href="#">Configurações</a></span></li><br>
+            <li onclick="loghout()"><span>Terminar sessão</span></li>
+          </ul>
+        </aside>
+
+    <main class="main">
+       
+
+    <div class="total">
+      
+        <div class="form-grid">
+          
+          <section>
+            <h3>Informações da conta</h3>
+            <input type="text" placeholder="Nome do Usuário"><br>
+            <input type="email" placeholder="Email do usuário"><br>
+            <input type="password" placeholder="password do usuário"><br>
+            <button type="submit" class="btn">Salvar</button>
+          </section>
+         <h2>Configurações</h2>
+          <section>
+            <h3>Alterar senha</h3>
+            <input type="password" placeholder="Senha actua"><br>
+            <input type="password" placeholder="Nova senha"><br>
+            <input type="password" placeholder="Confirme a nova senha"><br>
+            <button type="submit" class="btn">Actualizar senha</button>
+          </section>
+        </div>
+
+        <div class="formulario2">
+          <section>
+            <h3>Perferências</h3>
+            <div class="radio-group">
+              <label for="">Tema:</label>
+              <label for=""><input type="radio" name="tema" checked>Claro</label>
+              <label for=""><input type="radio" name="tema" checked>Escuro</label>
+            </div>
+            <label for="idioma">Idioma:</label>
+            <select name="" id="idioma">
+              <option value="">Português</option>
+              <option value="">Inglês</option>
+            </select>
+          </section>
+          <section>
+            <h3>Acesso a permissões</h3>
+            <label for="">Permissões</label>
+            <button type="submit" class="permitir">Editar permissões</button>
+          </section>
+        </div>
+   </div>
+    <div class="Terminar" id="mensagem">
+      <div class="conteudo">
+        <div class="">
+          <form action="" method="post" id="mensagem">
+            <h3>Tens a certeza de queres Terminar sessão?</h3><br><br><br><br>
+            <div class="buttons">
+              <button class="botão-save" onclick="closeForm()">Sim</button>
+              <button class="botão-fechar" onclick="closeForm()">Não</button>
+              </div>
+          </form>
+        </div>
+      </div>
+    </div>
+    </main>
+
+    <script src="Js.js"></script>
+</body>
+</html>

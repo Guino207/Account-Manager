@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Plano de Contas</title>
+  <link rel="stylesheet" href="./assets/css/Plano.css">
+</head>
+<body>
+
+  
+  <div class="container">
+    <aside class="contido">
+      <h2>ACCOUNT MANAGER</h2>
+      <ul>
+        <li><span><a href="Dashboard.html">Dashboard</a></span></li>
+        <li class="active"><span><a href="#">Plano de Contas</a></span></li>
+        <li><span><a href="Lançamento.html">Lançamentos</a></span></li>
+        <li><span><a href="Relatório.html">Relatórios</a></span></li>
+        <li><span><a href="Settings.html">Configurações</a></span></li>
+        <li onclick="loghout()"><span>Terminar sessão</span></li>
+      </ul>
+    </aside>
+
+    <main class="main">
+      <div class="header">
+        <h1>Plano de Contas</h1>
+        <div class="user">
+          <span>Usuário</span>
+        </div>
+      </div>
+
+      <button class="criarConta" onclick="openForm()">+ Nova Conta</button>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Código</th>
+            <th>Nome da Conta</th>
+            <th>Tipo</th>
+            <th>Categoria</th>
+          </tr>
+        </thead>
+
+
+        <tbody>
+          <tr>
+            <td>1.1.1</td><td>Caixa</td><td>Ativo</td><td>Ativo Circulante</td>
+          </tr>
+          <tr>
+            <td>1.2.1</td><td>Estoques</td><td>Ativo</td><td>Ativo Circulante</td>
+          </tr>
+          <tr>
+            <td>2.1.1</td><td>Fornecedores</td><td>Passivo</td><td>Operacional</td>
+          </tr>
+          <tr>
+            <td>3.1.1</td><td>Vendas</td><td>Receita</td><td>Operacional</td>
+          </tr>
+        </tbody>
+      </table>
+    
+
+    <div class="SpaceNeutro" id="form">
+      <div class="form">
+        <div class="form-header">
+          <h2>Nova Conta</h2>
+          <button onclick="closeForm()" class="fechar">X</button>
+        </div>
+        <label for="">Nome da Conta:</label>
+        <input type="text" placeholder="Nome da Conta" />
+        <label for="">Tipo de Conta:</label>
+        <select>
+          <option value="1">Receita</option>
+          <option value="2">Ativo</option>
+          <option value="3">Passivo</option>
+        </select>
+        <label for="">Categoria:</label>
+        <input type="text" placeholder="Categoria" required>
+        <label for="">Código:</label>
+        <input type="number" placeholder="Código" required>
+        <div class="form-buttons">
+          <button class="save" type="submit" name="SalvarDados" onclick="closeForm()">Salvar</button>
+          <button onclick="closeForm()">Cancelar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="Terminar" id="mensagem">
+    <div class="conteudo">
+      <div class="">
+        <form action="" method="post" id="mensagem">
+          <h3>Tens a certeza de queres Terminar sessão?</h3><br><br><br><br>
+          <div class="buttons">
+            <button class="botão-save" onclick="closeForm()">Sim</button>
+            <button class="botão-fechar" onclick="closeForm()">Não</button>
+            </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+</main>
+  <script src="Js.js"></script>
+</body>
+</html>

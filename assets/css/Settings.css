@@ -1,0 +1,220 @@
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f1f3f5;
+    }
+
+    .container {
+      display: flex;
+      height: 100vh;
+    }
+
+    aside {
+      width: 220px;
+      background-color: #0f1d40;
+      color: white;
+      padding: 20px 0;
+      height: 100vh;
+    }
+
+    aside h2 {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    aside ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    aside ul li {
+      padding: 10px 20px;
+      display: flex;
+      align-items: center;
+      cursor: pointer;
+    }
+
+    aside ul li:hover {
+      background-color: #1b263b;
+    }
+
+    aside ul li span {
+      margin-left: 10px;
+    }
+
+    .main {
+    flex: 1;
+    padding: 26px;
+    background: #f1f3f5;
+  }
+  
+ 
+a{
+    text-decoration: none;
+    color: antiquewhite;
+    }
+    ul li.active a {
+    color: #69f;
+    font-weight: bold;
+  }
+
+  /* Espaço para o encerramento de sessão imediata */
+
+  .Terminar {
+    position: absolute;
+    top: 0; 
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(245, 245, 245, 0.63);
+    display: none;
+    align-items: center;
+  }
+ 
+.conteudo{
+  position: relative;
+  right: 3px;
+  padding: 2em;
+  border-radius: 10px;
+  width: 50%;
+  max-width: 700px;
+  background-color: white;
+  left: 25%;
+}
+form {
+  padding: 10px;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+  height: 120x;
+}
+form button:hover{
+  background-color: #176B87;
+}
+.buttons{
+  display: flex;
+  gap: 10px;
+}
+.botão-fechar,.botão-save{
+  width: 50%;
+    padding: 10px;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+h3{
+  color: #000;
+  text-align: center;
+  font-family: sans-serif;
+}
+.botão-save {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 11px;
+  cursor: pointer;
+}
+.botão-fechar{
+  background-color: rgb(245, 245, 245);
+  color: #000;
+  border: none;
+  padding: 10px;
+  border-radius: 11px;
+  cursor: pointer;
+}
+.botão-fechar:hover{
+  background-color: red;
+}
+
+/* A parte do body */
+.form-grid{
+  display: flex;
+  width: 100%;
+}
+.formulario2{
+  display: flex;
+  width: 100%;
+  padding: 1.1rem;
+}
+.total{
+  width: 100%;
+  height: 100vh;
+  position: relative;
+  left:-2%;
+}
+.form-grid,section{
+  padding: 1.1rem;
+  
+}
+section{
+  width: 50%;
+}
+h3{
+  margin-bottom: 1rem;
+  color: #333;
+}
+input,select{
+  width: 100%;
+  padding: 0.7rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  outline: none;
+}
+label{
+  display: block;
+  margin-bottom: 0.5rem;
+}
+.radio-group,label{
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0;
+}
+.radio-group{
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 0.5rem 0 1rem 0;
+}
+select{
+  background-color: #fff;
+  border: 1px solid #ccc;
+}
+input[type="checkbox"]{
+  margin-right: 0.5rem;
+}
+.btn{
+  padding: 0.8rem;
+  background: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+.btn:hover{
+  background: #0056b3;
+}
+.permitir:hover{
+  background: #0056b3;
+}
+button{
+  width: 106%;
+}
+.permitir{
+  width: 90%;
+  padding: 0.8rem;
+  background: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+}
