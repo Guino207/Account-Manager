@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+</head>
+<body>
+<div class="container">
+    <aside>
+      <h2>ACCOUNT MANAGER</h2>
+      <ul>
+        <li class="active"><span><a href="">Dashboard</a></span></li><br>
+        <li><span><a href="Plano.html">Plano de Contas</a></span></li><br>
+        <li><span><a href="Lançamento.html">Lançamentos</a></span></li><br>
+        <li><span><a href="Relatorio.html">Relatórios</a></span></li><br>
+        <li><span><a href="Settings.html">Configurações</a></span></li><br>
+        <li onclick="loghout()"><span>Terminar sessão</span></li>
+      </ul>
+    </aside>
+
+    <main class="main">
+      <div class="header">
+        <h1>Dashboard</h1>
+        <div class="user"><span>Usuário</span></div>
+      </div>
+
+
+      <div class="completo">
+        <div class="cards">
+          <div class="card">
+            <h3>Saldo Total</h3>
+            <p>R$ 12.345,67</p>
+          </div>
+          <div class="card">
+            <h3>Receitas</h3>
+            <p>R$ 8.000,00</p>
+          </div>
+          <div class="card">
+            <h3>Despesas</h3>
+            <p>R$ 5.000,00</p>
+          </div>
+        </div>
+      </div>
+
+    
+  <div style="margin-top: 30px;">
+    <h4>Últimos Lançamentos</h4>
+    <table>
+      <thead>
+        <tr>
+          <th>Data</th>
+          <th>Descrição</th>
+          <th>Tipo</th>
+          <th>Valor</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>27/07/2025</td>
+          <td>Venda produto X</td>
+          <td>Receita</td>
+          <td>R$ 1200,00</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="Terminar" id="mensagem">
+        <div class="conteudo">
+            <div class="">
+              <form action="" method="post" id="mensagem">
+                <h3>Tens a certeza de queres Terminar sessão?</h3><br><br><br><br>
+                <div class="buttons">
+                  <button class="botão-save" onclick="closeForm()">Sim</button>
+                  <button class="botão-fechar" onclick="closeForm()">Não</button>
+                  </div>
+              </form>
+            </div>
+          </div>
+    </div>
+
+    </main>
+</div>
+</body>
+</html>
