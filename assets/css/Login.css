@@ -29,6 +29,7 @@ form input{
     margin-bottom: 15px;
     border: 1px solid #ccc;
     border-radius: 5px;
+    outline: none;
 }
 form{
     width: 100%;
